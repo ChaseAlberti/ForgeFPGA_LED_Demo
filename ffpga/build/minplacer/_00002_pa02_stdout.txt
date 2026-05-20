@@ -1,0 +1,80 @@
+
+Min-placement step: Set up placement.
+There are 119 instances. After combining instances in chains, there are 87 instances to place.
+There are 400 nets in the design, 0 of which have fanout larger than 49. Average fanout is 2.30.
+There is 1 clock in the design.
+Resource usages:
+ Type=L: Capacity=140 Utilized=99 NumInst=69. [ChainLen=1]=45 [ChainLen=2]=18 [ChainLen=3]=6
+ Type=M: Capacity=40 Utilized=0 NumInst=0.
+ Type=IOB: Capacity=184 Utilized=18 NumInst=18.
+Min-placement step: Global placement and legalization.
+Legalizing chains on RBB-L: Legalizing chains of RBB-L:  Len=3.(6|0) Len=2.(32|0) *
+Legalizing non-chains of RBB-L: .(31,0|0,0)
+Improving the placement of 69 instances for resource type(s) of RBB-L RBB-M: ..............................................................................................................
+Min-placement step ends: Global placement and legalization. Runtime: 0:0:10 (CPU time), 0:0:10 (real time); peak memory: 1305MB.
+
+
+There are 119 instances. After combining instances in chains, there are 87 instances to place.
+There are 400 nets in the design. Average fanout is 2.30.
+There is 1 clock in the design.
+Resource usages:
+ Type=L: Capacity=140 Utilized=99 NumInst=69. [ChainLen=1]=45 [ChainLen=2]=18 [ChainLen=3]=6
+ Type=M: Capacity=40 Utilized=0 NumInst=0.
+ Type=IOB: Capacity=184 Utilized=18 NumInst=18.
+Min-placement step: Replication (mode=1).
+Min-placement step ends: Replication (mode=1). Runtime: 0:0:10 (CPU time), 0:0:10 (real time); peak memory: 1338MB.
+
+
+There are 119 instances. After combining instances in chains, there are 87 instances to place.
+There are 400 nets in the design. Average fanout is 2.30.
+There is 1 clock in the design.
+Resource usages:
+ Type=L: Capacity=140 Utilized=99 NumInst=69. [ChainLen=1]=45 [ChainLen=2]=18 [ChainLen=3]=6
+ Type=M: Capacity=40 Utilized=0 NumInst=0.
+ Type=IOB: Capacity=184 Utilized=18 NumInst=18.
+Min-placement step: Detaild placement (mode=2).
+Long connection estimation: ...........
+Short connection estimation: ..........
+[ITER=0] WNS=-9113,M=5.556 TNS=-2509119 PathNumObj=3 ***&&&&&
+[ITER=1] WNS=-9113,M=5.556 TNS=-2509119 x PathNumObj=4 *
+[ITER=2] WNS=-9034,M=5.517 TNS=-2508922 PathNumObj=3 ***&&&&&
+[ITER=3] WNS=-9034,M=5.517 TNS=-2508922 x PathNumObj=4 ***&
+[ITER=4] WNS=-9024,M=5.512 TNS=-2511448 PathNumObj=3 ***&
+[ITER=5] WNS=-9022,M=5.511 TNS=-2515169 PathNumObj=3 ***&&&&&
+[ITER=6] WNS=-9022,M=5.511 TNS=-2515169 x PathNumObj=4 ***&&&&&
+[ITER=7] WNS=-9022,M=5.511 TNS=-2515169 PathNumObj=3 ***&&&&&
+[ITER=8] WNS=-9022,M=5.511 TNS=-2515169 x PathNumObj=4 ***&&&&&
+[ITER=9] WNS=-9022,M=5.511 TNS=-2515169 PathNumObj=3 ***&&&&&
+[ITER=10] WNS=-9022,M=5.511 TNS=-2515169 x PathNumObj=4 
+
+Placement timing:
+         Clock        Group  Achievable Frequency(MHz)
+--------------  -----------  -------------------------
+           CLK   <UDEF_CLK>                    90.736 
+
+
+Min-placement step ends: Detaild placement (mode=2). Runtime: 0:0:30 (CPU time), 0:0:30 (real time); peak memory: 1415MB.
+
+
+There are 119 instances. After combining instances in chains, there are 87 instances to place.
+There are 400 nets in the design. Average fanout is 2.30.
+There is 1 clock in the design.
+Resource usages:
+ Type=L: Capacity=140 Utilized=99 NumInst=69. [ChainLen=1]=45 [ChainLen=2]=18 [ChainLen=3]=6
+ Type=M: Capacity=40 Utilized=0 NumInst=0.
+ Type=IOB: Capacity=184 Utilized=18 NumInst=18.
+Min-placement step: Delay and congestion estimation (fastest_delay=0 gentable=0 mode=1).
+Long connection estimation: ..........
+Short connection estimation: ..........
+Long connection estimation: (50)w---------(60)----------(70)----------(80)----------(90)----------(100)-
+Long connection estimation: (50)pxxxxxxxxx(60)xxxxxxxxxx(70)xxxxxxxxxx(80)xxxxxxxxxx(90)xxxxxxxxxx(100)x
+
+Placement timing:
+         Clock        Group  Achievable Frequency(MHz)
+--------------  -----------  -------------------------
+           CLK   <UDEF_CLK>                    90.736 
+
+
+Min-placement step ends: Delay and congestion estimation (fastest_delay=0 gentable=0 mode=1). Runtime: 0:0:10 (CPU time), 0:0:10 (real time); peak memory: 1374MB.
+
+

@@ -1,0 +1,20 @@
+PrePlaceDly=51519
+#PLC_RUNDIR=minplacer\00002_pa02_00003_wl timing=6664 cg=0
+PlaceDly=6664
+TWL=29700
+PEAKMEM=1305MB
+#PLC_RUNDIR=minplacer\00002_pa02_00004_repopt timing=6664 cg=0
+PlaceDly=6664
+TWL=29700
+PEAKMEM=1338MB
+#PLC_RUNDIR=minplacer\00002_pa02_00005_post timing=11021 cg=0
+PostIter=10
+PlaceDly=11021
+TWL=30480
+PEAKMEM=1415MB
+TotPostIter=10
+#PLC_RUNDIR=minplacer\00002_pa02_00006_rplan timing=11021 cg=50
+FinderPnRatio=50
+FinderPnIter=0
+PlaceDly=11021
+PEAKMEM=1374MB

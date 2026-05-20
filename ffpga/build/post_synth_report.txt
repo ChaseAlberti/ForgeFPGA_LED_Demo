@@ -1,0 +1,23 @@
+
+9. Printing statistics.
+
+=== sevenseg ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      574 wires
+     1072 wire bits
+      574 public wires
+     1072 public wire bits
+       35 ports
+       35 port bits
+      471 cells
+       62   CARRY4
+      243   FDRE
+       27   INV
+       26   LUT2
+       17   LUT3
+       25   LUT4
+       36   LUT5
+       35   LUT6
+
